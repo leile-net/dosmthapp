@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+
+  <head>
+    <meta charset="UTF-8" />
+    <title>do something!</title>
+
+  </head>
+  <body>
+    <link rel="stylesheet" href="./css/main.css">
+    <!-- <script type="module" src="/src/renderer.js"> </script> -->
+    
+    <h1 id = "grouppgheader"></h1>
+
+
+    <script> 
+      const allgroups = JSON.parse(localStorage.getItem("allgroups"))
+      for (const group of allgroups){
+          console.log(group.groupname)
+      }
+    </script>
+
+    <div id = "groupcontent"></div><br>
+    <script type="module" src="/javascripts/groups_bundle.js"></script>
+
+    <div class = "btn" id = "rollbutton"> roll </div>
+    <!-- <script src="./javascripts/groupsinit.js"></script> -->
+
+    <br><br>
+    
+    <div id="resultdiv"></div>
+    <div class = "btn" id = "deletegroupbutton">delete group</div>
+    <div class = "btn" id = "editgroupbutton">edit group</div><br><br>
+
+    <a href = "./index.html" style = "text-decoration: none; color: inherit;">
+      <div class = "btn" > back </div>
+    </a>
+    <br><br>
+   
+
+  </body>
+</html>
